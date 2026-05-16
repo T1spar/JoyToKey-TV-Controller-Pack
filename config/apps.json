@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Steam Big Picture",
+    "profile": "NativeController",
+    "processNames": ["steam.exe", "steamwebhelper.exe"],
+    "pathPrefixes": [],
+    "fullscreenOnly": true
+  },
+  {
+    "name": "Kodi",
+    "profile": "NativeController",
+    "processNames": ["kodi.exe"],
+    "pathPrefixes": [],
+    "fullscreenOnly": true
+  }
+]

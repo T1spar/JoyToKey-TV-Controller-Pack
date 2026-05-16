@@ -1,0 +1,9 @@
+logs/
+*.log
+JoyToKeyPath.txt
+ControllerOverride.txt
+JoyToKey.ini
+AppLink.dat
+*.bak
+*.tmp
+backup-old/
